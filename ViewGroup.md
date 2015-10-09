@@ -3,3 +3,5 @@
 [space and GridLayout](http://android-developers.blogspot.jp/2011/11/new-layout-widgets-space-and-gridlayout.html)
 
 [百分比布局](http://mrfu.me/android/2015/08/31/percent_support_library/)
+
+[recyclerView 坑](http://www.aliog.com/31191.html)

@@ -1,0 +1,1 @@
+[入门](http://www.jianshu.com/p/c8ff4a999a28)

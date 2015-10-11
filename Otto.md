@@ -2,4 +2,4 @@
 
 [示例](http://www.jianshu.com/p/80fbb545828d)
 
-[胖虎的介绍](http://blog.csdn.net/ljphhj/article/details/37727325)
+[两种事件方式](http://blog.5ibc.net/p/13305.html)

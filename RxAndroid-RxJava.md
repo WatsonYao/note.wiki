@@ -7,3 +7,5 @@
 [错过的响应式 Js](https://github.com/bboyfeiyu/android-tech-frontier/tree/master/androidweekly/%E9%82%A3%E4%BA%9B%E5%B9%B4%E6%88%91%E4%BB%AC%E9%94%99%E8%BF%87%E7%9A%84%E5%93%8D%E5%BA%94%E5%BC%8F%E7%BC%96%E7%A8%8B)
 
 [函数式响应型 Js](http://www.infoq.com/cn/articles/functional-reactive-programming)
+
+[抛物线总结](http://gank.io/post/560e15be2dca930e00da1083)

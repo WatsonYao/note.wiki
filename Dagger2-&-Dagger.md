@@ -7,3 +7,5 @@ http://blog.csdn.net/zjbpku/article/details/42109891
 [网泡翻译](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/0519/2892.html)
 
 [官方例子](http://blog.csdn.net/piglite/article/details/48017187)
+
+[网泡Dagger](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/0510/2856.html)

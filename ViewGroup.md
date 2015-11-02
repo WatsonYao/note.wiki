@@ -5,3 +5,5 @@
 [百分比布局](http://mrfu.me/android/2015/08/31/percent_support_library/)
 
 [recyclerView 坑](http://www.aliog.com/31191.html)
+
+[fragment shareelement动画](https://github.com/bherbst/FragmentTransitionSample)

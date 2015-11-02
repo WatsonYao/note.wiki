@@ -9,3 +9,5 @@
 [函数式响应型 Js](http://www.infoq.com/cn/articles/functional-reactive-programming)
 
 [抛物线总结](http://gank.io/post/560e15be2dca930e00da1083)
+
+[What is ReactiveX?（English）](http://www.captechconsulting.com/blogs/getting-started-with-rxjava-and-android)

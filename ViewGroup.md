@@ -7,3 +7,5 @@
 [recyclerView 坑](http://www.aliog.com/31191.html)
 
 [fragment shareelement动画](https://github.com/bherbst/FragmentTransitionSample)
+
+[theme](http://www.hidroh.com/2015/02/16/support-multiple-themes-android-app/)

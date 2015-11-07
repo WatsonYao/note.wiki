@@ -1,3 +1,5 @@
 [一天之内的app](http://www.jianshu.com/p/cf496fc408b2)
 
 [重构](http://keeganlee.me/post/android/20150605)
+
+[打包](http://www.jayfeng.com/2015/11/07/Android%E6%89%93%E5%8C%85%E7%9A%84%E9%82%A3%E4%BA%9B%E4%BA%8B/)

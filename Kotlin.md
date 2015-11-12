@@ -1,1 +1,0 @@
-[中文站](http://kotlinlang.cn/)

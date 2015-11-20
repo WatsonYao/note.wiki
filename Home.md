@@ -7,3 +7,5 @@ Welcome to the note wiki!
 adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp'
 
 [git](http://my.oschina.net/xdev/blog/114383)
+
+[showcase](https://developers.google.com/web/showcase/?hl=en)

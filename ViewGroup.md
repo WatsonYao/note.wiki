@@ -9,3 +9,7 @@
 [fragment shareelement动画](https://github.com/bherbst/FragmentTransitionSample)
 
 [theme](http://www.hidroh.com/2015/02/16/support-multiple-themes-android-app/)
+
+[指纹识别官方](https://developer.android.com/samples/FingerprintDialog/index.html)
+
+[style 实践指纹](https://github.com/StylingAndroid/UserIdentity)

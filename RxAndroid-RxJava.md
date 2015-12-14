@@ -11,3 +11,5 @@
 [抛物线总结](http://gank.io/post/560e15be2dca930e00da1083)
 
 [What is ReactiveX?（English）](http://www.captechconsulting.com/blogs/getting-started-with-rxjava-and-android)
+
+[高级操作符](http://akarnokd.blogspot.hu/2015/12/the-new-completable-api-part-1.html)

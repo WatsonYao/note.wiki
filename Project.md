@@ -5,3 +5,5 @@
 [打包](http://www.jayfeng.com/2015/11/07/Android%E6%89%93%E5%8C%85%E7%9A%84%E9%82%A3%E4%BA%9B%E4%BA%8B/)
 
 [反编译](http://stackoverflow.com/questions/1249973/decompiling-dex-into-java-sourcecode)
+
+[架构](http://www.jianshu.com/p/8ca27934c6e6)

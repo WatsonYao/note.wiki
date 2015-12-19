@@ -7,3 +7,5 @@
 [kotlin 视频翻译](https://realm.io/cn/news/droidcon-michael-pardo-kotlin/)
 
 [kotlin 博客](http://blog.andresteingress.com/2013/12/13/programming-android-with-kotlin/)
+
+[kotlin 博客](http://www.sitepoint.com/streamline-android-java-code-with-kotlin/)

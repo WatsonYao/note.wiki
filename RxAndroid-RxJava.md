@@ -13,3 +13,5 @@
 [What is ReactiveX?（English）](http://www.captechconsulting.com/blogs/getting-started-with-rxjava-and-android)
 
 [高级操作符](http://akarnokd.blogspot.hu/2015/12/the-new-completable-api-part-1.html)
+
+[Java8](https://medium.com/@nicopasso/java-8-stream-on-android-c629e4237d5f#.f672lk7qx)

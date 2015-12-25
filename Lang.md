@@ -9,3 +9,5 @@
 [kotlin 博客](http://blog.andresteingress.com/2013/12/13/programming-android-with-kotlin/)
 
 [kotlin 博客](http://www.sitepoint.com/streamline-android-java-code-with-kotlin/)
+
+[博客 中文](http://www.oschina.net/translate/why-kotlin-is-my-next-programming-language-c25c001e26e3)

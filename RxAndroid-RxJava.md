@@ -15,3 +15,5 @@
 [高级操作符](http://akarnokd.blogspot.hu/2015/12/the-new-completable-api-part-1.html)
 
 [Java8](https://medium.com/@nicopasso/java-8-stream-on-android-c629e4237d5f#.f672lk7qx)
+
+[场景使用](http://blog.csdn.net/theone10211024/article/details/50435325)

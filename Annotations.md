@@ -24,7 +24,8 @@ And dereferenced in the onCreate() method:
 Example example = Parcels.unwrap(getIntent().getParcelableExtra("example"));
 ```
   
-```@Parcel
+```  
+@Parcel
 public class Example {
     String name;
     int age;

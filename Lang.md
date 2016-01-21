@@ -13,3 +13,5 @@
 [kotlin博客 中文](http://www.oschina.net/translate/why-kotlin-is-my-next-programming-language-c25c001e26e3)
 
 [JW 大神推荐kotlin](https://docs.google.com/document/d/1ReS3ep-hjxWA8kZi0YqDbEhCqTt29hG8P44aA9W0DM8/edit?hl=en&forcehl=1)
+
+[Swift](http://wiki.jikexueyuan.com/project/swift/)

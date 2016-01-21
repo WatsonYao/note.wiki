@@ -1,4 +1,4 @@
-Welcome to the note wiki!
+[Kotlin](https://wangjiegulu.gitbooks.io/kotlin-for-android-developers-zh/content/)
 
 [weekly 中文](https://github.com/bboyfeiyu/android-tech-frontier/wiki)
 

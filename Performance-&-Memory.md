@@ -9,3 +9,5 @@
 [UI性能](http://music4kid.github.io//android/2016/01/11/android-performance-ui/)
 
 [胡凯翻译四](http://geek.csdn.net/news/detail/50692)
+
+[65535 M+](https://developer.android.com/tools/building/multidex.html)

@@ -7,3 +7,5 @@
 [反编译](http://stackoverflow.com/questions/1249973/decompiling-dex-into-java-sourcecode)
 
 [架构](http://www.jianshu.com/p/8ca27934c6e6)
+
+[realm翻译官方实践](https://realm.io/cn/news/romain-guy-chet-haase-developing-for-android/)

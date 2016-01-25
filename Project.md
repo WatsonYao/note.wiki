@@ -9,3 +9,5 @@
 [架构](http://www.jianshu.com/p/8ca27934c6e6)
 
 [realm翻译官方实践](https://realm.io/cn/news/romain-guy-chet-haase-developing-for-android/)
+
+[官方实践 medium](https://medium.com/google-developers/developing-for-android-introduction-5345b451567c#.4mv95tt31)

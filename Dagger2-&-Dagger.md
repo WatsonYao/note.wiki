@@ -1,3 +1,5 @@
+[dagger2 学习博客](http://blog.fidroid.com/post/android/dagger-on-android-dagger2xiang-jie)
+
 http://codethink.me/2015/08/06/dependency-injection-with-dagger-2/
 
 http://blog.csdn.net/zjbpku/article/details/42109891

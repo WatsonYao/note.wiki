@@ -7,3 +7,5 @@
 [UI Testing with Espresso](https://github.com/codepath/android_guides/wiki/UI-Testing-with-Espresso)
 
 [Unit Testing with Robolectric](https://github.com/codepath/android_guides/wiki/Unit-Testing-with-Robolectric)
+
+[Junit4 博客](http://caizhitao.com/2015/07/20/android-test-use-junit4/)

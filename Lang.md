@@ -15,3 +15,5 @@
 [JW 大神推荐kotlin](https://docs.google.com/document/d/1ReS3ep-hjxWA8kZi0YqDbEhCqTt29hG8P44aA9W0DM8/edit?hl=en&forcehl=1)
 
 [Swift](http://wiki.jikexueyuan.com/project/swift/)
+
+[kotlin 技巧](http://antonioleiva.com/kotlin-awesome-tricks-for-android/?utm_source=Android+Weekly&utm_campaign=976701a07c-Android_Weekly_191&utm_medium=email&utm_term=0_4eb677ad19-976701a07c-337885257)

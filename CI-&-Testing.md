@@ -9,3 +9,5 @@
 [Unit Testing with Robolectric](https://github.com/codepath/android_guides/wiki/Unit-Testing-with-Robolectric)
 
 [Junit4 博客](http://caizhitao.com/2015/07/20/android-test-use-junit4/)
+
+[CI ](http://blog.csdn.net/voiceofnet/article/details/45197883)

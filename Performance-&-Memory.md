@@ -11,3 +11,5 @@
 [胡凯翻译四](http://geek.csdn.net/news/detail/50692)
 
 [65535 M+](https://developer.android.com/tools/building/multidex.html)
+
+[移动图片](http://blog.ibireme.com/2015/11/02/mobile_image_benchmark/)

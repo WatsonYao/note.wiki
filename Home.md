@@ -12,6 +12,8 @@ adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp'
 
 [git](http://my.oschina.net/xdev/blog/114383)
 
+[git 实践](http://sfsheng0322.github.io/2016/02/29/git-branch.html)
+
 [showcase](https://developers.google.com/web/showcase/?hl=en)
 
 [droidcon2015](https://skillsmatter.com/conferences/6712-droidcon-2015#skillscasts)

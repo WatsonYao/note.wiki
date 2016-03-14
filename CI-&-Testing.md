@@ -13,3 +13,5 @@
 [CI ](http://blog.csdn.net/voiceofnet/article/details/45197883)
 
 [解放双手——Android自动化测试](http://blog.csdn.net/eclipsexys/article/details/45622813)
+
+[Jenkins Android](http://blog.csdn.net/it_talk/article/details/50261229)

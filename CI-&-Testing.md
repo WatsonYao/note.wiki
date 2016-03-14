@@ -11,3 +11,5 @@
 [Junit4 博客](http://caizhitao.com/2015/07/20/android-test-use-junit4/)
 
 [CI ](http://blog.csdn.net/voiceofnet/article/details/45197883)
+
+[解放双手——Android自动化测试](http://blog.csdn.net/eclipsexys/article/details/45622813)

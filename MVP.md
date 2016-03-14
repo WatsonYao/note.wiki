@@ -11,3 +11,5 @@
 [MVP on Android](https://github.com/konmik/konmik.github.io/wiki/Introduction-to-Model-View-Presenter-on-Android)
 
 [MVP on Android 2](http://www.tinmegali.com/en/model-view-presenter-mvp-in-android-part-2/)
+
+[UI架构 实践](https://github.com/pedrovgs/EffectiveAndroidUI)

@@ -14,4 +14,6 @@
 
 [解放双手——Android自动化测试](http://blog.csdn.net/eclipsexys/article/details/45622813)
 
+[Android 自动化测试入门](https://segmentfault.com/a/1190000004338384)
+
 [Jenkins Android](http://blog.csdn.net/it_talk/article/details/50261229)

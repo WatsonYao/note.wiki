@@ -17,3 +17,5 @@
 [Android 自动化测试入门](https://segmentfault.com/a/1190000004338384)
 
 [Jenkins Android](http://blog.csdn.net/it_talk/article/details/50261229)
+
+[UI 自动化测试概览](http://android.jobbole.com/80780/)

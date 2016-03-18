@@ -13,3 +13,5 @@
 [65535 M+](https://developer.android.com/tools/building/multidex.html)
 
 [移动图片](http://blog.ibireme.com/2015/11/02/mobile_image_benchmark/)
+
+[debug 方式](https://medium.com/sebs-top-tips/analyse-data-flows-without-the-debugger-android-studio-protips-3-ef2885aaffd9#.y4aiyj91i)

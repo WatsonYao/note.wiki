@@ -1,5 +1,7 @@
 [kotlin github 合集](https://github.com/mcxiaoke/awesome-kotlin#tutorials)
 
+[Kotlin 中文](http://kotlindoc.com/index.html)
+
 [unity](https://unity3d.com/learn/tutorials/topics/scripting)
 
 [Kotlin for Android](https://wangjiegulu.gitbooks.io/kotlin-for-android-developers-zh/content/)

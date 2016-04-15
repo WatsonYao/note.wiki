@@ -23,3 +23,5 @@ adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp'
 [droidcon2015](https://skillsmatter.com/conferences/6712-droidcon-2015#skillscasts)
 
 [天天博客](http://www.cnblogs.com/tiantianbyconan/)
+
+[大牛博客](http://blog.zhaiyifan.cn/)

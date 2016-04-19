@@ -1,3 +1,7 @@
+[APP 框架](https://github.com/android10/Android-CleanArchitecture)
+
+[APP 框架](https://github.com/pedrovgs/EffectiveAndroidUI/)
+
 [kotlin github 合集](https://github.com/mcxiaoke/awesome-kotlin#tutorials)
 
 [Kotlin 中文](http://kotlindoc.com/index.html)

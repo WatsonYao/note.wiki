@@ -2,6 +2,8 @@
 
 [APP 框架](https://github.com/pedrovgs/EffectiveAndroidUI/)
 
+[APP 框架 Dagger＋MVP](https://github.com/saulmm/Avengers)
+
 [kotlin github 合集](https://github.com/mcxiaoke/awesome-kotlin#tutorials)
 
 [Kotlin 中文](http://kotlindoc.com/index.html)

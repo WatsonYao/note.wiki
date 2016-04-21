@@ -19,3 +19,5 @@
 [Jenkins Android](http://blog.csdn.net/it_talk/article/details/50261229)
 
 [UI 自动化测试概览](http://android.jobbole.com/80780/)
+
+[世界级的测试](http://blog.zhaiyifan.cn/2016/02/23/world-class-testing-development-pipeline-for-android-part-2/)

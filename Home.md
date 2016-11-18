@@ -19,3 +19,11 @@ po [[[[UIApplication sharedApplication] keyWindow] rootViewController] _printHie
 
 [开源App](https://github.com/pcqpcq/open-source-android-apps)
 
+[开源控件](train_day_card_countdown.png train_day_card_stretching.png train_day_card_warmup.png)
+
+[Styling Android](https://blog.stylingandroid.com/)
+
+[美团博客](https://blog.stylingandroid.com/)
+
+[Android Dev Blog](http://android-developers.blogspot.jp/)
+

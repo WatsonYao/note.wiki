@@ -9,8 +9,6 @@ po [[[[UIApplication sharedApplication] keyWindow] rootViewController] _printHie
 
 [droidcon2015](https://skillsmatter.com/conferences/6712-droidcon-2015#skillscasts)
 
-[开源App](https://github.com/pcqpcq/open-source-android-apps)
-
 [Styling Android](https://blog.stylingandroid.com/)
 
 [美团博客](https://blog.stylingandroid.com/)

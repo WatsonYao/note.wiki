@@ -9,6 +9,8 @@ po [[[[UIApplication sharedApplication] keyWindow] rootViewController] _printHie
 
 [droidcon2015](https://skillsmatter.com/conferences/6712-droidcon-2015#skillscasts)
 
+[droidcon 2016](https://skillsmatter.com/conferences/7411-droidcon-london-2016?utm_source=Android+Weekly&utm_campaign=309f4188e7-Android_Weekly_229&utm_medium=email&utm_term=0_4eb677ad19-309f4188e7-337885257#showModal?modal-signup-complete)
+
 [Styling Android](https://blog.stylingandroid.com/)
 
 [美团博客](https://blog.stylingandroid.com/)
